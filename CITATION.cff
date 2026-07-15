@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this catalogue, please cite the archived Zenodo record."
+title: "A primitive 3x3 semimagic square of distinct squares with seven equal line sums"
+type: dataset
+version: 0.1.0
+doi: "10.5281/zenodo.21375945"
+date-released: 2026-07-15
+authors:
+  - given-names: "Mustapha"
+    family-names: "Rherrad"
+    affiliation: "Mystimath (Independent Researcher)"
+    orcid: "https://orcid.org/0009-0003-5681-6412"
+license: "CC-BY-4.0"
