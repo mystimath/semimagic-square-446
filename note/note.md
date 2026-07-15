@@ -5,13 +5,16 @@ Independent Researcher, [Mystimath](https://mystimath.org)
 ORCID: [0009-0003-5681-6412](https://orcid.org/0009-0003-5681-6412)  
 DOI: [10.5281/zenodo.21375945](https://doi.org/10.5281/zenodo.21375945)
 
-**Version 1.0.0 — 15 July 2026**
+**Version 1.0.1 — 15 July 2026**
 
 ## Abstract
 
-We report an apparently new primitive 3×3 semimagic square whose nine entries
-are distinct positive integer squares and for which seven of the eight standard
-line sums are equal. The common sum is itself a square, `257049 = 507²`.
+We report the independent rediscovery and formal verification of a primitive
+3×3 semimagic square whose nine entries are distinct positive integer squares
+and for which seven of the eight standard line sums are equal. The same class
+was posted earlier under the display name “Navin Kumar shah” in a 20 September 2023 online comment,
+with one evident typographical error [5]. The common sum is itself a square,
+`257049 = 507²`.
 An exhaustive computation over roots from 1 through 500 produced 3,661
 canonical semimagic classes, including 3,054 primitive classes. Testing the six
 transversals of every class found four classes with seven equal line sums: the
@@ -32,11 +35,13 @@ Sallows [2] published a celebrated near-magic example in 1997, and Bremner [3]
 subsequently studied squared squares with seven equal sums and constructed
 parametric families.
 
-The present computation classifies 3×3 semimagic squares of distinct positive
-squares with roots bounded by 500, modulo the natural row, column, and
-transpose symmetries. It recovers the Sallows class and reveals a second
-primitive class admitting a magic transversal. This class has maximum root 446
-and common sum `507²`.
+The present computation independently recovers and classifies 3×3 semimagic
+squares of distinct positive squares with roots bounded by 500, modulo the
+natural row, column, and transpose symmetries. It recovers the Sallows class and
+reveals a second primitive class admitting a magic transversal. This class has
+maximum root 446 and common sum `507²`. An equivalent arrangement had
+previously been posted under the display name “Navin Kumar shah” in a 2023 comment on *Plus Magazine*
+[5].
 
 ## 2. Definitions
 
@@ -177,7 +182,7 @@ representative.
 Within the stated search domain, the 446 class is consequently the only
 primitive magic-transversal class other than Sallows.
 
-## 6. Prior-art search and novelty statement
+## 6. Prior art and attribution
 
 Sallows's 1997 article [2] gives the primitive maximum-root 127 example with
 common sum `147²`. Bremner [3] explicitly identifies it as a squared square
@@ -192,12 +197,46 @@ A prior-art search was conducted in July 2026 using the exact common sum
 root 446, and combinations of the terms “semimagic square”, “magic square of
 squares”, “squared square”, and “seven equal sums”. The consulted indexed
 literature, OEIS material, specialist web pages, and general web results did not
-produce this exact class or an equivalent arrangement.
+initially produce this exact class or an equivalent arrangement. After the
+release of version 1.0.0, an earlier occurrence was brought to the author's
+attention in a comment posted under the display name “Navin Kumar shah” on 20 September 2023 beneath
+the *Plus Magazine* article “Win money with magic squares” [5]. Shah gives the
+roots in the arrangement
 
-This negative search result is evidence, not a proof of historical priority.
-The class is therefore described here as **apparently new**. A previously
-published but unindexed occurrence, or an instance embedded in a parametric
-family without the explicit numerical specialization, may still exist.
+```text
+218  313  314
+103  394  302
+446   62  233
+```
+
+and states the common sum `257049` and the exceptional diagonal sum `465708`.
+The printed `314` is evidently a typographical error for `334`: replacing it
+by `334` makes all six row and column sums equal to `257049`, while
+`334² + 394² + 446² = 465708`, exactly the diagonal total stated in the
+comment. After this correction, the arrangement contains the same nine roots
+and is equivalent under the symmetries used here to the maximum-root 446 class
+in Section 3. Figure 1 preserves the relevant public page as viewed on 15 July
+2026. The display name is reported exactly as shown; the comment does not
+establish the poster's verified identity.
+
+![**Figure 1.** Screenshot of the public *Plus Magazine* comment page, captured
+15 July 2026. The 2023 max-root 446 square appears under the display name
+“Navin Kumar shah”; the later 2025 squares appear separately under the display
+name “Navin451.” No identity link between those display names is
+asserted.](figures/plus_comment_12278_2026-07-15.png){ width=95% }
+
+The same page contains three further squares posted under the display name
+“Navin451” on 8 November 2025. Direct calculation confirms that each uses nine
+distinct positive square entries and has exactly seven equal standard line
+sums. Their common sums are respectively `46010409`, `52814646`, and
+`48783606`; their unequal diagonal sums are respectively `18125292`,
+`26444883`, and `26444883`. The page supplies no evidence that “Navin451” and
+“Navin Kumar shah” identify the same person.
+
+Accordingly, this note makes no claim of priority for the numerical square.
+Its contribution is the independent rediscovery and reproducible formal
+verification of the class, together with its placement in the exhaustive
+classification through `R = 500` reported here.
 
 ## 7. Published data and independent verification
 
@@ -254,8 +293,13 @@ The exhaustive `R = 500` catalogue contains 3,661 canonical semimagic classes
 of nine distinct positive squares, of which 3,054 are primitive. Only four
 classes admit a magic transversal. Three are Sallows and its scalings by 2 and
 3. The fourth has maximum root 446, is primitive, has common sum `507²`, and is
-distinct from the Sallows orbit. No prior occurrence of this exact class was
-located in the July 2026 search, so it is reported as apparently new.
+distinct from the Sallows orbit. It was independently rediscovered by the
+present computation; an equivalent arrangement had already been posted by
+the display name “Navin Kumar shah” in 2023 [5]. The exhaustive classification and verification
+through `R = 500` remain the principal contributions of this work. Searches at
+higher root bounds will explicitly compare any recovered classes with the three
+verified 2025 squares posted under the display name “Navin451” and will report
+any match.
 
 ## References
 
@@ -270,6 +314,9 @@ located in the July 2026 search, so it is reported as apparently new.
 4. A. Wesołowski, “Magic sums of 3 X 3 semimagic squares composed of squares,”
    *The On-Line Encyclopedia of Integer Sequences*, A265198 (2015),
    [https://oeis.org/A265198](https://oeis.org/A265198).
+5. “Navin Kumar shah” (display name), comment on “Win money with magic squares,” *Plus Magazine*,
+   20 September 2023,
+   [https://plus.maths.org/comment/12278](https://plus.maths.org/comment/12278).
 
 ## License
 

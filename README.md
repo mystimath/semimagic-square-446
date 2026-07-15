@@ -9,7 +9,7 @@ Author: Mustapha Rherrad, Independent Researcher at [Mystimath](https://mystimat
 
 Archived record: [10.5281/zenodo.21375945](https://doi.org/10.5281/zenodo.21375945).
 
-Publication note: [PDF v1.0.0](note/semimagic_square_446_v1.0.0.pdf) and
+Publication note: [PDF v1.0.1](note/semimagic_square_446_v1.0.1.pdf) and
 [Markdown source](note/note.md).
 
 ```text
@@ -23,7 +23,7 @@ pairwise-distinct roots at most 500. Of these, 3,054 are primitive. Exactly
 four classes admit a magic transversal: the Sallows class, its scalings by 2
 and 3, and the max-root 446 class presented here.
 
-## Historical context and apparent novelty
+## Historical context and attribution
 
 Lee Sallows published his well-known near-magic square of nine distinct squares
 in 1997 in *The Mathematical Intelligencer*. It has seven equal line sums, a
@@ -36,12 +36,20 @@ have greatest common divisor 1, and its canonical orbit is distinct under row
 permutations, column permutations, and transposition. It is therefore a second
 primitive class in this range with a magic transversal.
 
-As of the prior-art search carried out in July 2026, no occurrence of this exact
-class, its nine roots, or its common sum in this configuration was found in the
-consulted literature, online catalogues, or indexed web pages. We therefore
-report it as **apparently new**, not as a proven claim of absolute historical
-priority. Relevant earlier work includes Lee Sallows, “The Lost Theorem” (1997),
-and Andrew Bremner, “On squares of squares” (1999).
+The present computation independently rediscovered the max-root 446 class. An
+equivalent arrangement had already been posted under the display name “Navin Kumar shah” on 20
+September 2023 in a [comment on *Plus Magazine*](https://plus.maths.org/comment/12278).
+The comment prints `314²` where `334²` is required; `334` makes the stated
+common sum `257049` and exceptional diagonal sum `465708` both exact. This
+package therefore makes no claim of priority for the numerical square. Its
+contribution is the formal verification of the primitive class and its
+placement in the exhaustive classification through `R = 500`.
+The repository also preserves a
+[screenshot of the public comment page](note/figures/plus_comment_12278_2026-07-15.png),
+captured on 15 July 2026. Three later squares shown there under the distinct
+display name “Navin451” have been checked: all three have nine distinct square
+entries and exactly seven equal standard line sums. The page does not establish
+that the two display names belong to the same person.
 
 ## Verification
 
@@ -70,5 +78,6 @@ License; see `LICENSE-CODE`.
 
 ## Citation and status
 
-This is a pre-publication package. Citation metadata, authorship, license, DOI,
-and the final note will be completed before the first public release.
+Version 1.0.1 corrects the prior-art statement in version 1.0.0 and credits
+the 2023 online comment posted under the display name “Navin Kumar shah.” The archived DOI identifies the public
+Zenodo record.
