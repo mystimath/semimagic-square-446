@@ -5,7 +5,7 @@ Independent Researcher, [Mystimath](https://mystimath.org)
 ORCID: [0009-0003-5681-6412](https://orcid.org/0009-0003-5681-6412)  
 DOI: [10.5281/zenodo.21375945](https://doi.org/10.5281/zenodo.21375945)
 
-**Version 0.1.0 — 15 July 2026**
+**Version 1.0.0 — 15 July 2026**
 
 ## Abstract
 

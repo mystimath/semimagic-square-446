@@ -9,6 +9,9 @@ Author: Mustapha Rherrad, Independent Researcher at [Mystimath](https://mystimat
 
 Archived record: [10.5281/zenodo.21375945](https://doi.org/10.5281/zenodo.21375945).
 
+Publication note: [PDF v1.0.0](note/semimagic_square_446_v1.0.0.pdf) and
+[Markdown source](note/note.md).
+
 ```text
 233²  446²   62²
 334²  218²  313²
