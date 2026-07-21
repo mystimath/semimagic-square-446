@@ -5,3 +5,8 @@ __pycache__/
 dist/
 *.pdf
 !note/*.pdf
+
+# État local des outils d'assistance
+.codex/
+.codex-state/
+logs/codex-sessions/
